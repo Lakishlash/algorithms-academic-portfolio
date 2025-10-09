@@ -1,0 +1,9 @@
+artifacts/phase6_results.csv  —  Baselines vs agents (early) — results table
+figures/phase6_returns.png  —  Bar chart — Phase 6 returns
+artifacts/phase7_fair_results.csv  —  Fair comparison table (uses agents' learned graphs)
+figures/phase7_fair_returns.png  —  Bar chart — fair returns
+figures/phase8_shd.png  —  Bar chart — Structural Hamming Distance
+figures/phase8_bic.png  —  Bar chart — BIC on training data
+artifacts/phase7_multiseed_results.csv  —  Optional multi-seed summary (means ± std)
+config.yaml  —  Full experiment configuration
+SIT320_OptionA_HD.ipynb  —  Main notebook with all cells

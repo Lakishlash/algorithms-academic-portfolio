@@ -1,0 +1,40 @@
+seed: 42
+device: cpu
+
+data:
+  root: "/Users/lakishwijewardene/anaconda_projects/11HD/data"
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+
+tiling:
+  use_tile_coding: true
+  num_tilings: 8
+  tiles_per_dim: 8
+
+policy:
+  type: epsilon_greedy
+  epsilon: 0.1
+  gamma: 0.99
+  alpha: 0.1
+
+train:
+  episodes: 1000
+  max_steps_per_episode: 500
+
+eval:
+  metrics: [avg_return, success_rate, episode_length]
+
+paths:
+  figures: "figures"
+  artifacts: "artifacts"
+  logs: "logs"
+
+graph:
+  max_indegree: 2
+
+budget:
+  T: 100
+
+stall:
+  L_stall: 10

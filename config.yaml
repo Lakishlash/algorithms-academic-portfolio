@@ -1,0 +1,94 @@
+seed: 42
+device: cpu
+data:
+  root: /Users/lakishwijewardene/anaconda_projects/11HD/data
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+tiling:
+  use_tile_coding: true
+  num_tilings: 8
+  tiles_per_dim: 8
+  L: 4
+  I_g:
+  - 3
+  - 7
+  search:
+    L_candidates:
+    - 4
+    - 8
+    - 12
+    Ig_candidates:
+    - - 3
+    - - 7
+    - - 3
+      - 7
+    agent: tabular_q
+    dev_override:
+      episodes: 40
+      max_steps_per_episode: 120
+    metric: avg_return_last5
+policy:
+  type: epsilon_greedy
+  epsilon: 0.1
+  gamma: 0.99
+  alpha: 0.1
+train:
+  episodes: 40
+  max_steps_per_episode: 120
+eval:
+  metrics:
+  - avg_return
+  - success_rate
+  - episode_length
+paths:
+  figures: figures
+  artifacts: artifacts
+  logs: logs
+graph:
+  max_indegree: 2
+budget:
+  T: 60
+stall:
+  L_stall: 10
+cpt:
+  alpha: 0.5
+reward:
+  alpha: 1.0
+  beta: 1.0
+gen:
+  N_s: 2000
+  metrics:
+  - heldout_ll
+  - js_marginals
+  js:
+    pairs:
+    - - 0
+      - 1
+    - - 1
+      - 2
+rl:
+  state:
+    edge_bins: 5
+dqn:
+  hidden_sizes:
+  - 64
+  - 64
+  lr: 0.001
+  batch_size: 64
+  buffer_size: 10000
+  start_steps: 200
+  update_after: 200
+  update_every: 50
+  target_tau: 0.005
+  double_q: true
+  eps_end: 0.01
+  eps_decay_steps: 2000
+report:
+  seeds:
+  - 42
+  - 1
+  - 2
+dataset:
+  name: asia
+  N_s: 5000

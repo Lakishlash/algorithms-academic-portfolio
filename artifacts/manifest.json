@@ -1,0 +1,38 @@
+[
+  {
+    "path": "artifacts/phase6_results.csv",
+    "description": "Baselines vs agents (early) \u2014 results table"
+  },
+  {
+    "path": "figures/phase6_returns.png",
+    "description": "Bar chart \u2014 Phase 6 returns"
+  },
+  {
+    "path": "artifacts/phase7_fair_results.csv",
+    "description": "Fair comparison table (uses agents' learned graphs)"
+  },
+  {
+    "path": "figures/phase7_fair_returns.png",
+    "description": "Bar chart \u2014 fair returns"
+  },
+  {
+    "path": "figures/phase8_shd.png",
+    "description": "Bar chart \u2014 Structural Hamming Distance"
+  },
+  {
+    "path": "figures/phase8_bic.png",
+    "description": "Bar chart \u2014 BIC on training data"
+  },
+  {
+    "path": "artifacts/phase7_multiseed_results.csv",
+    "description": "Optional multi-seed summary (means \u00b1 std)"
+  },
+  {
+    "path": "config.yaml",
+    "description": "Full experiment configuration"
+  },
+  {
+    "path": "SIT320_OptionA_HD.ipynb",
+    "description": "Main notebook with all cells"
+  }
+]

@@ -1,0 +1,2 @@
+method,bic_train,heldout_ll,js_marginals_mean,shd_directed,prec_dir,rec_dir,prec_skel,rec_skel
+hill_climb_bic,-9102.086754744601,-2.2642562561357455,0.0005365165267294033,8,0.5,0.5,0.875,0.875
