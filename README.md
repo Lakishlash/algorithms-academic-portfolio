@@ -15,7 +15,4 @@ No code is merged into `main`.
 - [`topic-08-linear-programming`](../../tree/topic-08-linear-programming) — formulations and solution procedures.
 - [`topic-09-network-flow`](../../tree/topic-09-network-flow) — max-flow/min-cut ideas and applications.
 - [`topic-10-decision-processes-and-rl`](../../tree/topic-10-decision-processes-and-rl) — sequential decision making and basic RL.
-
-## How to browse
-On GitHub: open the **Branches** tab and select a topic branch.  
-
+- [`topic-11-learning-bayesian-network-structure`](../../tree/topic-11-learning-bayesian-network-structure) — structure learning with directed graphs.
